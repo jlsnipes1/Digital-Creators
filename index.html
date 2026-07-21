@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+ <head><script src="/_sdk/telemetry_sdk.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chef Portfolio</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Playfair+Display:wght@700;900&amp;display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <style>
+        :root { --fuchsia: #d946a8; --fuchsia-dark: #a8326e; --vh: 1vh; }
+        html, body { height: 100%; overflow-y: auto; }
+        body { font-family: 'DM Sans', sans-serif; }
+        .font-display { font-family: 'Playfair Display', serif; }
+        .fade-in { opacity: 0; transform: translateY(30px); transition: opacity 0.7s, transform 0.7s; }
+        .fade-in.visible { opacity: 1; transform: translateY(0); }
+        .hero-overlay { background: linear-gradient(135deg, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.4) 100%); }
+    </style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+  <script src="/_sdk/resizing_sdk.js" type="text/javascript"></script>
+ </head>
+ <body data-template-id="__page-root" class="w-full bg-black text-white"><!-- Hero -->
+  <header class="relative w-full h-screen"><img data-template-id="hero-image" loading="lazy" class="canva-image absolute inset-0 w-full h-full object-cover" src="images/pexels-batuhan-kocabas-123879152-23330916.jpg" alt="Hero image">
+   <div class="hero-overlay absolute inset-0"></div>
+   <nav class="relative z-10 flex items-center justify-between px-8 py-6 max-w-7xl mx-auto"><span data-template-id="nav-logo" class="canva-text font-display text-2xl" style="color: var(--fuchsia);"></span>
+   </nav>
+   <div class="relative z-10 flex flex-col items-center justify-center text-center px-6 h-[calc(100vh-120px)]">
+    <h1 data-template-id="hero-title" class="canva-text font-display leading-tight mb-4"></h1>
+    <p data-template-id="hero-subtitle" class="canva-text max-w-2xl text-lg opacity-90"></p>
+   </div>
+  </header>
+  <main><!-- Story -->
+   <section class="w-full py-24 px-6">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+     <div class="fade-in">
+      <h2 data-template-id="story-heading" class="canva-text font-display mb-6">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nisi pariatur necessitatibus temporibus vero deleniti eaque excepturi maxime saepe aut repellendus, facilis dolorum quidem molestias illo explicabo, modi tempore, corporis placeat.</h2>
+      <p data-template-id="story-text-1" class="canva-text mb-4 text-gray-300 leading-relaxed"></p>
+      <p data-template-id="story-text-2" class="canva-text text-gray-300 leading-relaxed"></p>
+     </div>
+     <div class="fade-in"><img data-template-id="story-image" loading="lazy" class="canva-image w-full h-96 object-cover rounded-2xl border-2" style="border-color: var(--fuchsia);" src="https://placehold.co/1000x1200/111827/ffffff?text=Placeholder" alt="Placeholder story image">
+     </div>
+    </div>
+   </section><!-- Skills -->
+   <section data-template-id="skills-section" class="canva-section w-full py-24 px-6">
+    <div class="max-w-6xl mx-auto">
+     <h2 data-template-id="skills-heading" class="canva-text font-display text-center mb-16"></h2>
+     <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div data-template-id="skill-1" class="canva-card p-6 rounded-xl text-center fade-in">
+       <div class="w-14 h-14 mx-auto mb-4 rounded-full flex items-center justify-center" style="background: var(--fuchsia);"><i data-lucide="flame" class="w-7 h-7 text-white"></i>
+       </div>
+       <h3 data-template-id="skill-1-title" class="canva-text font-bold mb-2"></h3>
+       <p data-template-id="skill-1-desc" class="canva-text text-sm"></p>
+      </div>
+      <div data-template-id="skill-2" class="canva-card p-6 rounded-xl text-center fade-in">
+       <div class="w-14 h-14 mx-auto mb-4 rounded-full flex items-center justify-center" style="background: var(--fuchsia);"><i data-lucide="chef-hat" class="w-7 h-7 text-white"></i>
+       </div>
+       <h3 data-template-id="skill-2-title" class="canva-text font-bold mb-2"></h3>
+       <p data-template-id="skill-2-desc" class="canva-text text-sm"></p>
+      </div>
+      <div data-template-id="skill-3" class="canva-card p-6 rounded-xl text-center fade-in">
+       <div class="w-14 h-14 mx-auto mb-4 rounded-full flex items-center justify-center" style="background: var(--fuchsia);"><i data-lucide="leaf" class="w-7 h-7 text-white"></i>
+       </div>
+       <h3 data-template-id="skill-3-title" class="canva-text font-bold mb-2"></h3>
+       <p data-template-id="skill-3-desc" class="canva-text text-sm"></p>
+      </div>
+      <div data-template-id="skill-4" class="canva-card p-6 rounded-xl text-center fade-in">
+       <div class="w-14 h-14 mx-auto mb-4 rounded-full flex items-center justify-center" style="background: var(--fuchsia);"><i data-lucide="wine" class="w-7 h-7 text-white"></i>
+       </div>
+       <h3 data-template-id="skill-4-title" class="canva-text font-bold mb-2"></h3>
+       <p data-template-id="skill-4-desc" class="canva-text text-sm"></p>
+      </div>
+     </div>
+    </div>
+   </section><!-- Projects -->
+   <section class="w-full py-24 px-6">
+    <div class="max-w-6xl mx-auto">
+     <h2 data-template-id="projects-heading" class="canva-text font-display text-center mb-16"></h2>
+     <div class="grid md:grid-cols-3 gap-8">
+      <div class="fade-in group">
+       <div class="overflow-hidden rounded-xl mb-4"><img data-template-id="project-1-image" loading="lazy" class="canva-image w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110" src="https://placehold.co/800x600/111827/ffffff?text=Project+1" alt="Placeholder project image 1">
+       </div>
+       <h3 data-template-id="project-1-title" class="canva-text font-bold mb-2"></h3>
+       <p data-template-id="project-1-desc" class="canva-text text-sm text-gray-400"></p>
+      </div>
+      <div class="fade-in group">
+       <div class="overflow-hidden rounded-xl mb-4"><img data-template-id="project-2-image" loading="lazy" class="canva-image w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110" src="https://placehold.co/800x600/111827/ffffff?text=Project+2" alt="Placeholder project image 2">
+       </div>
+       <h3 data-template-id="project-2-title" class="canva-text font-bold mb-2"></h3>
+       <p data-template-id="project-2-desc" class="canva-text text-sm text-gray-400"></p>
+      </div>
+      <div class="fade-in group">
+       <div class="overflow-hidden rounded-xl mb-4"><img data-template-id="project-3-image" loading="lazy" class="canva-image w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110" src="https://placehold.co/800x600/111827/ffffff?text=Project+3" alt="Placeholder project image 3">
+       </div>
+       <h3 data-template-id="project-3-title" class="canva-text font-bold mb-2"></h3>
+       <p data-template-id="project-3-desc" class="canva-text text-sm text-gray-400"></p>
+      </div>
+     </div>
+    </div>
+   </section><!-- Testimonials -->
+   <section data-template-id="testimonials-section" class="canva-section w-full py-24 px-6">
+    <div class="max-w-4xl mx-auto">
+     <h2 data-template-id="testimonials-heading" class="canva-text font-display text-center mb-16"></h2>
+     <div class="space-y-8">
+      <blockquote data-template-id="testimonial-1" class="canva-card p-8 rounded-xl fade-in">
+       <p data-template-id="testimonial-1-text" class="canva-text italic text-lg mb-4"></p><cite data-template-id="testimonial-1-author" class="canva-text font-bold not-italic"></cite>
+      </blockquote>
+      <blockquote data-template-id="testimonial-2" class="canva-card p-8 rounded-xl fade-in">
+       <p data-template-id="testimonial-2-text" class="canva-text italic text-lg mb-4"></p><cite data-template-id="testimonial-2-author" class="canva-text font-bold not-italic"></cite>
+      </blockquote>
+     </div>
+    </div>
+   </section><!-- Contact -->
+   <section class="w-full py-24 px-6">
+    <div class="max-w-4xl mx-auto text-center fade-in">
+     <h2 data-template-id="contact-heading" class="canva-text font-display mb-6"></h2>
+     <p data-template-id="contact-text" class="canva-text text-gray-300 mb-8 max-w-xl mx-auto"></p>
+     <div class="flex flex-wrap justify-center gap-8">
+      <div class="flex items-center gap-3"><i data-lucide="mail" class="w-5 h-5" style="color: var(--fuchsia);"></i> <span data-template-id="contact-email" class="canva-text"></span>
+      </div>
+      <div class="flex items-center gap-3"><i data-lucide="phone" class="w-5 h-5" style="color: var(--fuchsia);"></i> <span data-template-id="contact-phone" class="canva-text"></span>
+      </div>
+      <div class="flex items-center gap-3"><i data-lucide="map-pin" class="w-5 h-5" style="color: var(--fuchsia);"></i> <span data-template-id="contact-location" class="canva-text"></span>
+      </div>
+     </div>
+    </div>
+   </section>
+  </main>
+  <footer data-template-id="footer-section" class="canva-footer w-full py-8 px-6 text-center border-t border-gray-800">
+   <p data-template-id="footer-text" class="canva-text text-sm"></p>
+  </footer>
+  <script src="/_sdk/editing_sdk.js"></script>
+  <script>
+        lucide.createIcons();
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+    </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a11630ece2a2fb23',t:'MTc4MjQxMzc3NS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
